@@ -1,0 +1,43 @@
+# =============================================================================
+# Python
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# =============================================================================
+# Runtime artefacts
+# =============================================================================
+# Config and logs normally live in ~/.modi3-wake-fix/, but these guard against
+# anything written into the repo directory by a stray run or a manual override.
+*.log
+*.log.*
+config.json
+
+# =============================================================================
+# Tooling and editors
+# =============================================================================
+.claude/
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*~
+
+# =============================================================================
+# Windows
+# =============================================================================
+Thumbs.db
+ehthumbs.db
+desktop.ini
+*.lnk
+$RECYCLE.BIN/

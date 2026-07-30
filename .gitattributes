@@ -1,0 +1,10 @@
+# Store text files with LF in the repository regardless of the checkout
+# platform, so a contributor on Linux or macOS cannot produce a diff that
+# touches every line. Working copies on Windows still check out as-is.
+* text=auto eol=lf
+
+# Binary, never munge.
+*.wav binary
+*.lnk binary
+*.png binary
+*.ico binary
